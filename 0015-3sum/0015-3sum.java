@@ -20,7 +20,7 @@ class Solution {
                     result.add(Arrays.asList(nums[i], nums[l], nums[r]));
                     l++;
                     r--;
-
+                    //this both while loop is used to remove the duplicate elements or numbers
                     while (l < r && nums[l] == nums[l - 1]) {
                         l++;
                     }
